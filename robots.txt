@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /temp/
 Disallow: /cache/
 
-Sitemap: https://technosib-nsk.ru/sitemap.xml
+Sitemap: https://alisazigulina.github.io/laptop-repair-nsk/sitemap.html
